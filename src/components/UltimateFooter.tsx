@@ -63,29 +63,15 @@ export function UltimateFooter() {
           </div>
         </div>
 
-        <div className="pt-16 border-t border-white/[0.06]">
-          <div className="text-center mb-4">
-            <p className="text-xs text-zinc-600 tracking-wide uppercase">
-              © 2024 Dimas Chandra. All rights reserved.
-            </p>
-          </div>
-          <div className="flex justify-center">
-            <a 
-              href="https://hits.seeyoufarm.com/api/count/incr?slug=portofolio-iota-plum-35.vercel.app"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block text-xs text-zinc-500 bg-[#22C55E]/20 backdrop-blur-sm border border-[#22C55E]/30 px-4 py-2 rounded-lg hover:bg-[#22C55E]/30 transition-all duration-300 text-center max-w-[180px]"
-            >
-              <img 
-                src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fportofolio-iota-plum-35.vercel.app&count_bg=%2322C55E&title_bg=%23111111&icon=&iconColor=%23ffffff&title=hits&edge_flat=false" 
-                alt="Hits"
-                height="20"
-              />
-            </a>
-          </div>
+        <div className="pt-16 border-t border-white/[0.06] text-center">
+          <p className="text-xs text-zinc-600 tracking-wide uppercase mb-2">
+            © April 2026 Dimas Chandra. All rights reserved.
+          </p>
+          <p className="text-[10px] text-gray-600 tracking-wide uppercase">
+            Built with Next.js & Framer Motion
+          </p>
         </div>
       </div>
     </footer>
   );
 }
-

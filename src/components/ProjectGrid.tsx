@@ -1,4 +1,4 @@
-import { ArrowUpRight, Github, ExternalLink } from "lucide-react";
+import { Github, ExternalLink } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { FadeInSection } from "@/components/FadeInSection";
@@ -151,4 +151,3 @@ export function ProjectGrid() {
     </section>
   );
 }
-

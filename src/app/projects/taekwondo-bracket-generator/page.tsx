@@ -103,7 +103,7 @@ export default function TaekwondoBracketPage() {
               <div className="rounded-3xl bg-zinc-950/70 p-8 border border-white/[0.05]">
                 <h2 className="text-xl font-semibold text-white">Portfolio Caption</h2>
                 <p className="mt-6 text-sm italic leading-relaxed text-zinc-400">
-                  "🚀 Digitalisasi Turnamen: Dari Logika Algoritma ke Presisi Cetak. Gue baru aja nyelesain proyek Sistem Manajemen Turnamen Taekwondo yang fokus pada solusi otomatisasi bagan. Tantangan terbesarnya? Memastikan setiap garis bagan di PDF lurus sempurna sampai hitungan milimeter."
+                  &quot;🚀 Digitalisasi Turnamen: Dari Logika Algoritma ke Presisi Cetak. Gue baru aja nyelesain proyek Sistem Manajemen Turnamen Taekwondo yang fokus pada solusi otomatisasi bagan. Tantangan terbesarnya? Memastikan setiap garis bagan di PDF lurus sempurna sampai hitungan milimeter.&quot;
                 </p>
                 <div className="mt-6 flex flex-wrap gap-2">
                   {["#Nextjs", "#WebDevelopment", "#Taekwondo", "#Automation"].map((tag) => (
